@@ -1,0 +1,20 @@
+name: ue5-android-build
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+jobs:
+  build:
+    runs-on: self-hosted
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build UE5 Android
+        run: |
+          "${UE_ROOT}/Engine/Build/BatchFiles/RunUAT.sh" BuildCookRun \
+            -project="$(pwd)/NextGenCrime.uproject" -noP4 -platform=Android_ASTC \
+            -clientconfig=Shipping -cook -build -stage -pak -archive \
+            -archivedirectory="$(pwd)/Build/Android"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nextgen-crime-apk
+          path: Build/Android/**/*.apk
