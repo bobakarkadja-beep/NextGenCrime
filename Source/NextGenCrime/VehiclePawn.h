@@ -1,0 +1,1 @@
+[ANextGenVehicle]\n// VehiclePawn.h\n#include "Engine/VehiclePawn.h"\n#include "ChaosWheeledVehicleMovementComponent.h"\nUCLASS()\nclass ANextGenVehicle : public AWheeledVehiclePawn {
