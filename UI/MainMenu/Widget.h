@@ -1,0 +1,1 @@
+[MainMenuWidget]\n// MainMenuWidget\n#include "UI/MainMenuWidget.h"\nUCLASS()\nclass UMainMenuWidget : public UUserWidget {
