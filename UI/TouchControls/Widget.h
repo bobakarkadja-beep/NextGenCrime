@@ -1,0 +1,1 @@
+[UTouchControlsWidget]\n// Touch Controls\n#include "UI/TouchControlsWidget.h"\nUCLASS()\nclass UTouchControlsWidget : public UUserWidget {
