@@ -1,0 +1,1 @@
+[UMissionManager]\n// MissionManager\n#include "MissionManager.h"\nUCLASS()\nclass UMissionManager : public UGameInstanceSubsystem {
