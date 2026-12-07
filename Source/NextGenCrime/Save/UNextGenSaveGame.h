@@ -1,0 +1,1 @@
+[USaveGame]\n// SaveGame\n#include "Kismet/GameplayStatics.h"\nUCLASS()\nclass UNextGenSaveGame : public USaveGame {
